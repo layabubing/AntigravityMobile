@@ -1,0 +1,28 @@
+# Build artifacts
+/bridge/target/
+/bridge/data/
+/mobile/node_modules/
+/mobile/.expo/
+/mobile/dist/
+/mobile/web-build/
+/mobile/ios/
+/mobile/android/
+/mobile/*.ipa
+/mobile/*.apk
+
+# Local scratch and intermediate artifacts
+/.scratch/
+*.log
+.DS_Store
+Thumbs.db
+
+# Sensitive local config and signing files
+*.p12
+*.mobileprovision
+*.pem
+*.key
+.env
+.env.local
+bridge-config.local.json
+accounts.enc.json
+bridge-master.key
