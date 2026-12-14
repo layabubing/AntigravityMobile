@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "AntigravityMobile",
+    "slug": "antigravity-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "antigravitymobile",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.layabubing.antigravitymobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "扫描电脑端 AntigravityMobile 桥接服务配对二维码",
+        "NSLocalNetworkUsageDescription": "通过局域网连接电脑端 AntigravityMobile 桥接服务",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        },
+        "LSApplicationQueriesSchemes": [
+          "sidestore",
+          "altstore",
+          "shortcuts"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.layabubing.antigravitymobile",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "usesCleartextTraffic": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "允许使用相机扫描电脑端配对二维码"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#2563EB"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
