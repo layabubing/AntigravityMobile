@@ -50,6 +50,8 @@ npm start
 
 ## 三、iOS 七天自动续签配置
 
+完整的苹果手机构建、安装、续签与真机验收步骤见 [docs/ios-build-and-test-guide.md](docs/ios-build-and-test-guide.md)。
+
 1. 在 iPhone 上安装 SideStore，打开手机客户端「设置」页点击「添加到 SideStore」（或直接添加 GitHub Release 中的 `source.json`），安装 `AntigravityMobile`。
 2. 在 iOS「快捷指令」→「自动化」中新建每日定时自动化，关闭「运行前询问」，按顺序添加：连接 LocalDevVPN → 等待 2 秒 → SideStore「Refresh All Apps」→ 等待 30 秒 → 断开 VPN。
 3. 在手机端「设置」页登记设备 UDID，开启到期前本地通知提醒；同时电脑端桥接服务会在证书满第五天自动调用 `scripts/ios-auto-resign.ps1`（`sideloader-cli` 或 `AltServer`）执行续签。
